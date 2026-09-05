@@ -17,8 +17,8 @@ class Nivetha:
         self.location = "Namakkal, Tamil Nadu, India"
         self.degree = "BSc Data Analytics"
         self.college = "K.S. Rangasamy College of Arts and Science"
-        self.stack = ["Python", "C", "Power BI", "Tableau", "MS Excel", "Figma"]
-        self.currently_learning = ["Advanced Python", "Machine Learning", "Data Storytelling"]
+        self.stack = ["Python", "C", "Power BI", "Tableau", "MS Excel", "Figma","HTML","OOPS"]
+        self.currently_learning = ["Advanced Python", "Machine Learning", "Data Storytelling","Full Stack Development"]
         self.fun_fact = "I'm a Department 1st Ranker and a lifelong story reader 📚"
 
     def motto(self):
@@ -36,8 +36,8 @@ print(me.motto())
 
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![HTML]
-![Java]
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 
 **Data & BI Tools**
 
@@ -156,7 +156,7 @@ print(me.motto())
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/nivetha-8056n58)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:nivietha00@gmail.com)
-[![Prtfolio]()](https://nivetha-portfolio2007.netlify.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=google-chrome&logoColor=white)](https://nivetha-portfolio2007.netlify.app/)
 
 </div>
 
