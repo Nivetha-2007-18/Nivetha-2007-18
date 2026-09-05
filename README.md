@@ -36,6 +36,8 @@ print(me.motto())
 
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![HTML]
+![Java]
 
 **Data & BI Tools**
 
@@ -120,7 +122,7 @@ print(me.motto())
 | 📊 | Data Visualization | TATA – Forage |
 | 🤖 | Build with AI | Google For Developers |
 | 📈 | Power BI | ATS-Academy |
-
+| 🎨 | Figma | novitech-Academy |
 </div>
 
 <br/>
@@ -145,6 +147,7 @@ print(me.motto())
 🐍 Python           → Advanced scripting & automation
 🤖 Machine Learning  → Model building, workflows
 📖 Data Storytelling → Turning insights into narratives
+👩🏻‍💻 java              → OPPs concept
 ```
 
 ## 🌐 Connect with Me
@@ -153,6 +156,7 @@ print(me.motto())
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/nivetha-8056n58)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:nivietha00@gmail.com)
+[![Prtfolio]()](https://nivetha-portfolio2007.netlify.app/)
 
 </div>
 
