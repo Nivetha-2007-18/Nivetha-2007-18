@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Nivetha V — Data Analytics</title>
+<desc id="desc">A dark professional banner with teal and blue abstract data-inspired lines.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07111f"/><stop offset="1" stop-color="#111c2d"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#5eead4"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#94a3b8" stroke-opacity=".09" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="300" rx="22" fill="url(#bg)"/>
+<rect width="1200" height="300" rx="22" fill="url(#grid)"/>
+<circle cx="1030" cy="45" r="180" fill="#0f766e" opacity=".14"/>
+<circle cx="1120" cy="270" r="190" fill="#0284c7" opacity=".12"/>
+<g fill="none" stroke="url(#accent)" stroke-width="2" opacity=".55"><path d="M780 225L850 175 910 195 980 110 1040 135 1120 65"/><path d="M780 250L850 215 910 225 980 175 1040 185 1120 140" opacity=".5"/></g>
+<g fill="#5eead4"><circle cx="850" cy="175" r="5"/><circle cx="980" cy="110" r="5"/><circle cx="1120" cy="65" r="5"/></g>
+<rect x="70" y="58" width="5" height="184" rx="2.5" fill="url(#accent)"/>
+<text x="105" y="135" fill="#f8fafc" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" letter-spacing="1">NIVETHA V</text>
+<text x="108" y="180" fill="#5eead4" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600" letter-spacing="3">DATA ANALYTICS · BUSINESS INTELLIGENCE</text>
+<text x="108" y="220" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="18">Python  /  SQL  /  Power BI  /  Data Visualization</text>
+<text x="1120" y="265" text-anchor="end" fill="#94a3b8" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2">LEARN · ANALYZE · BUILD</text>
+</svg>
