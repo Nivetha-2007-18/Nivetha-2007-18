@@ -1,3 +1,4 @@
+[snake.yml](https://github.com/user-attachments/files/35936219/snake.yml)
 <div align="center">
 
 <img src="assets/profile-banner.svg" width="100%" alt="Nivetha V | Data Analytics · Python · Power BI · Frontend" />
@@ -197,3 +198,31 @@ I'm **Nivetha V**, a second-year **B.Sc. Data Analytics** student and Department
 <img width="300" height="33" alt="skills-marquee" src="https://github.com/user-attachments/assets/11ecdcb2-007e-411f-b271-da298a089bc3" />
 <img width="1200" height="300" alt="profile-banner" src="https://github.com/user-attachments/assets/1556a63c-afce-44bd-8908-776d78474a10" />
 <img width="1000" height="18" alt="divider" src="https://github.com/user-attachments/assets/fb6801bc-43ec-45ce-aa8c-4226a8b37415" />
+name: Generate contribution snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake-dark.svg?palette=github-dark
+      - uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
